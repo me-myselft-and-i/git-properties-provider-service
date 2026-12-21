@@ -1,0 +1,1 @@
+# git-properties-provider-service
